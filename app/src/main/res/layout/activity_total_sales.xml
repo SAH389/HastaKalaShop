@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_color">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/header_purple"
+        android:padding="20dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/btnBackTotalSales"
+            android:text="← "
+            android:textColor="@color/text_on_primary"
+            android:textSize="20sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="🛍️ Total Sales"
+            android:textColor="@color/text_on_primary"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <!-- TOTAL EARNINGS -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/colorPrimaryVariant"
+        android:padding="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:text="Total: "
+            android:textColor="@color/text_on_primary"
+            android:textSize="16sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tvTotalSalesIncome"
+            android:text="₹ 0.00"
+            android:textColor="@color/text_on_primary"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"/>
+
+        <TextView
+            android:id="@+id/tvTotalSalesCount"
+            android:text="0 sales"
+            android:textColor="#B2DFDB"
+            android:textSize="14sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <!-- FILTER BUTTONS -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/card_background"
+        android:padding="8dp">
+
+        <Button
+            android:id="@+id/btnTodayTS"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:text="Today"
+            android:textSize="13sp"
+            android:backgroundTint="@color/header_purple"
+            android:textColor="@color/text_on_primary"
+            android:layout_marginEnd="4dp"/>
+
+        <Button
+            android:id="@+id/btnWeekTS"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:text="This Week"
+            android:textSize="13sp"
+            android:backgroundTint="#CBD5E1"
+            android:textColor="#1B3A6B"
+            android:layout_marginEnd="4dp"/>
+
+        <Button
+            android:id="@+id/btnMonthTS"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:text="This Month"
+            android:textSize="13sp"
+            android:textColor="#1B3A6B"
+            android:backgroundTint="#CBD5E1"/>
+
+    </LinearLayout>
+
+    <!-- SALES LIST -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerTotalSales"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        android:clipToPadding="false"/>
+
+</LinearLayout>

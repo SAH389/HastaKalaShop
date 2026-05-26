@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1B3A6B</color>
+    <color name="colorPrimaryVariant">#0E7C7B</color>
+    <color name="colorSecondary">#E07B39</color>
+
+    <color name="background_color">#F0F4F8</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <color name="text_primary">#1B3A6B</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_accent">#FFFFFF</color>
+
+    <color name="header_purple">#6B4C9A</color>
+    <color name="whatsapp_green">#25D366</color>
+</resources>
